@@ -1,42 +1,107 @@
 <!DOCTYPE html>
 <!-- saved from url=(0018)http://dongluo.au/ -->
 <html>
-  <head>
-    <title>Dong Luo</title>
-    <link rel="stylesheet" href="./Dong Luo_files/style.css">
-  </head>
-  <body>
-    <header>
-        <h1>Dong Luo</h1>
-    </header>
+<head>
+  <title>Dong Luo</title>
+  <style>
+    /* Early 2000s styles with a professional twist */
+    html {
+
+    }
+    body {
+      max-width: 1200px; /* Maximum width of the content */
+      margin: auto; /* Center the container */
+      background-color: #FFFFF0; /* Ivory background for a vintage look */
+      font-family: 'Times New Roman', Times, serif;
+      color: #000033; /* Dark blue text */
+      margin: 0 auto;
+      padding: 0;
+    }
+    header {
+      background-color: #00008B; /* Deep blue header */
+      color: #FFFFFF; /* White text for contrast */
+      padding-top: 20px;
+      padding-bottom: 10px;
+      width: 100%;
+      text-align: left;
+      border-bottom: 5px double #F0E68C; /* Khaki double-line for separation */
+    }
+    .container {
+      height: 100vh; /* Set container height to 100% of viewport height */
+      border: 1px solid #000033; /* Solid line boundary */
+      background-color: #FFFFFF; /* White background for content */
+      padding: 15px; /* Padding inside the container */
+    }
+    .welcome-content {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+    }
+    .welcome-text {
+      flex: 1;
+      padding-right: 20px;
+    }
+    .welcome-image {
+      flex: 0 1 200px; /* Fixed size for image container */
+      padding: 10px;
+    }
+    .welcome-image img {
+      width: 100%;
+      height: auto;
+      border: 1px solid #000033; /* Framed image */
+    }
+    h1, h2 {
+      font-family: 'Courier New', Courier, monospace; /* Monospaced font for headers */
+    }
+    a {
+      color: #00008B; /* Match links to header color */
+    }
+    a:hover {
+      text-decoration: underline; /* Underline on hover for interactivity */
+      color: #F0E68C; /* Khaki color on hover */
+    }
+    h2 {
+      border-bottom: 2px solid #00008B; /* Underlined headers */
+      margin-bottom: 10px;
+    }
+    address {
+      font-style: normal; /* Addresses are typically italic, but we override this for a more professional look */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="padding-left: 20px;">Dong Luo</h1>
+  </header>
+  <div class="container">
     <main>
-        <section>
-    <h2>Welcome!</h2>
-    <div class="welcome-content">
-        <div class="welcome-text">
-            <p>I'm Dong Luo, a PhD student in Statistics at the University of Melbourne. 
-            This is my personal website where you can find information about my research interests, publications, and contact details.</p>
+      <section>
+        <h2>Welcome!</h2>
+        <div class="welcome-content">
+          <div class="welcome-text">
+            <p>Greetings! I am Dong Luo, a dedicated PhD student in Statistics at the University of Melbourne. My website is a digital gateway to my research, publications, and academic pursuits. Feel free to browse and connect.</p>
+          </div>
+          <div class="welcome-image">
+            <img src="./Dong Luo_files/profile.jpg" alt="Dong Luo Academic Profile" width="200">
+          </div>
         </div>
-        <div class="welcome-image">
-            <img src="./Dong Luo_files/profile.jpg" alt="Dong_Luo" width="200">
-        </div>
-    </div>
-  </section>
-        <section>
-            <h2>Research Interests</h2>
-            <p>My research interests include Bayesian statistical methods and semi-supervised estimation.</p>
-        </section>
-        <section>
-            <h2>Contact Information</h2>
-            <p>Email: dong.luo@student.unimelb.edu.au</p>
-            <p>Phone: +61 (3) 9384 5479</p>
-            <p>School of Mathematics and Statistics<br>
-               University of Melbourne<br>
-               1 Monash Road<br>
-               Parkville, Victoria, 3010<br>
-               Australia
-            </p>
-        </section>
+      </section>
+      <section>
+        <h2>Research Interests</h2>
+        <p>I am engrossed in the intricacies of Bayesian statistical methods and the cutting-edge domain of semi-supervised learning.</p>
+      </section>
+      <section>
+        <h2>Contact Information</h2>
+        <address>
+          <strong>Email:</strong> <a href="mailto:dong.luo@student.unimelb.edu.au">dong.luo@student.unimelb.edu.au</a><br>
+          <strong>Phone:</strong> <a href="tel:+61393845479">+61 (3) 9384 5479</a><br>
+          School of Mathematics and Statistics<br>
+          University of Melbourne<br>
+          1 Monash Road, Parkville<br>
+          Victoria, 3010, Australia
+        </address>
+      </section>
     </main>
+  </div>
 </body>
 </html>
