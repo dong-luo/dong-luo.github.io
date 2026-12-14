@@ -1,120 +1,74 @@
-<!DOCTYPE html>
-<!-- saved from url=(0018)http://dongluo.au/ -->
-<html>
+<!doctype html>
+<html lang="en-AU">
 <head>
-  <title>Dong Luo</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dong Luo | Statistics</title>
   <style>
     body {
-      max-width: 920px;
-      margin: 20px auto;
-      background-color: #f8f3df;
-      font-family: 'Times New Roman', Times, serif;
-      color: #111133;
-      border: 3px double #2f2f5f;
-      box-shadow: 0 0 0 1px #d5ceb5 inset;
+      max-width: 46em;
+      margin: 2em auto;
+      padding: 0 1em;
+      background: white;
+      color: black;
+      font: 17px/1.35 "Times New Roman", Times, serif;
     }
     header {
-      background-color: #2f2f5f;
-      color: #f8f3df;
-      padding: 16px 0 12px;
-      width: 100%;
-      text-align: left;
-      border-bottom: 4px double #b8ab7f;
-    }
-    .container {
-      border: 1px solid #2f2f5f;
-      background-color: #fffdf5;
-      padding: 18px 24px 24px;
-    }
-    .welcome-content {
       display: flex;
-      align-items: flex-start;
-      gap: 16px;
-      margin-top: 12px;
+      align-items: center;
+      gap: 1.6em;
     }
-    .welcome-text {
-      flex: 1;
-      padding-right: 20px;
-    }
-    .welcome-image {
-      flex: 0 0 210px;
-      padding: 2px;
-      background: #efe8cb;
-      border: 1px solid #5f5f87;
-    }
-    .welcome-image img {
-      width: 100%;
-      height: auto;
-      border: 2px double #2f2f5f;
-    }
-    h1, h2 {
-      font-family: Georgia, 'Times New Roman', Times, serif;
-    }
-    h1 {
-      margin: 0;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      font-size: 34px;
-      font-variant: small-caps;
-    }
-    a {
-      color: #00008B;
-      text-decoration: underline;
-    }
-    a:hover {
-      color: #5f2f2f;
-    }
-    h2 {
-      border-bottom: 1px solid #2f2f5f;
-      border-left: 5px solid #b8ab7f;
-      padding-left: 8px;
-      margin-bottom: 10px;
-      font-size: 26px;
-    }
-    address {
-      font-style: normal;
-      line-height: 1.5;
-    }
-    section + section {
-      border-top: 1px dotted #8a8ab0;
-      margin-top: 16px;
-      padding-top: 16px;
+    img { border: 1px solid #555; }
+    h1 { margin: 0; line-height: 1.15; }
+    h2 { margin: .9em 0 .35em; font-size: 1.3em; color: #800000; }
+    p, ul { margin: .4em 0; }
+    ul { padding-left: 1.5em; }
+    li + li { margin-top: .2em; }
+    address { font-style: normal; margin-top: .85em; overflow-wrap: anywhere; }
+    a:link { color: #0000bb; }
+    a:visited { color: #551a8b; }
+    a:hover, a:focus { color: #a00000; }
+    hr { border: 0; border-top: 1px solid #888; margin: 1.25em 0 .5em; }
+    @media (max-width: 36em) {
+      body { margin: 1em auto; }
+      header { display: block; }
+      img { float: right; width: 26%; height: auto; margin: 0 0 .5em .6em; }
+      hr { clear: both; }
     }
   </style>
 </head>
 <body>
   <header>
-    <h1 style="padding-left: 20px;">Dong Luo</h1>
+    <img src="Dong%20Luo_files/profile.jpg" width="190" height="190" alt="Dong Luo">
+    <div>
+      <h1>Dong Luo</h1>
+      <p><em>PhD in Statistics, University of Melbourne</em></p>
+      <address>
+        School of Mathematics and Statistics<br>
+        University of Melbourne<br>
+        1 Monash Road, Parkville, Victoria 3010, Australia
+        <p>
+          Email: <a href="mailto:dong.luo@unsw.edu.au">dong.luo@unsw.edu.au</a><br>
+          Phone: <a href="tel:+61393845479">+61 (3) 9384 5479</a>
+        </p>
+      </address>
+    </div>
   </header>
-  <div class="container">
-    <main>
-      <section>
-        <h2>Welcome!</h2>
-        <div class="welcome-content">
-          <div class="welcome-text">
-            <p>Greetings! I am Dong Luo, a dedicated PhD student in Statistics at the University of Melbourne. My website is a digital gateway to my research, publications, and academic pursuits. Feel free to browse and connect.</p>
-          </div>
-          <div class="welcome-image">
-            <img src="./Dong Luo_files/profile.jpg" alt="Dong Luo Academic Profile" width="200">
-          </div>
-        </div>
-      </section>
-      <section>
-        <h2>Research Interests</h2>
-        <p>I am engrossed in the intricacies of Bayesian statistical methods and the cutting-edge domain of semi-supervised learning.</p>
-      </section>
-      <section>
-        <h2>Contact Information</h2>
-        <address>
-          <strong>Email:</strong> <a href="mailto:dong.luo@student.unimelb.edu.au">dong.luo@student.unimelb.edu.au</a><br>
-          <strong>Phone:</strong> <a href="tel:+61393845479">+61 (3) 9384 5479</a><br>
-          School of Mathematics and Statistics<br>
-          University of Melbourne<br>
-          1 Monash Road, Parkville<br>
-          Victoria, 3010, Australia
-        </address>
-      </section>
-    </main>
-  </div>
+
+  <hr>
+  <main>
+    <h2>Research interests</h2>
+    <ul>
+      <li>Bayesian statistical methods</li>
+      <li>Semi-supervised learning</li>
+    </ul>
+
+    <h2>Links</h2>
+    <ul>
+      <li><a href="https://www.unsw.edu.au/research/cbdrh/about-us/people/dong-luo">My profile at UNSW Sydney</a> (Centre for Big Data Research in Health)</li>
+      <li><a href="https://ms.unimelb.edu.au/">School of Mathematics and Statistics</a>,
+        <a href="https://www.unimelb.edu.au/">University of Melbourne</a></li>
+    </ul>
+  </main>
 </body>
 </html>
